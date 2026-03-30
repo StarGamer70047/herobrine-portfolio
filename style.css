@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  background: linear-gradient(135deg, #000000, #0a0a0a);
+  color: #00ffcc;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #050505;
+}
+
+nav a {
+  color: #00ffcc;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+.glow {
+  text-shadow: 0 0 10px #00ffcc, 0 0 25px #00ffcc;
+}
+
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+.card {
+  border: 1px solid #00ffcc;
+  padding: 20px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 0 25px #00ffcc;
+  transform: scale(1.05);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.btn:hover {
+  background: #00ffcc;
+  color: black;
+}
